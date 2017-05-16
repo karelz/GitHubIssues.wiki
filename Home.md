@@ -1,1 +1,2 @@
-Welcome to the GitHubIssues wiki!
+New Web UI tooling:
+* [[Architecture]]
