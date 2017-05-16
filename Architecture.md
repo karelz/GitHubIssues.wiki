@@ -4,16 +4,31 @@ Architecture for new tooling with web UI - see issue [#9](https://github.com/kar
 
 ## Backend
 
+**NB:** Database names are up for discussion.
+
 1. Database to mirror all Github (GH) issues changes:
+    * For now, lets call DbIssues.
     * New data is pulled via GitHub [API](https://developer.github.com/v3/) every ~10 mins -- see #142 for details
     * Database backend captures each issue timeline: Azure tables (the schema is pretty trivial with 1-2 indexes)
     * _Feature:_ Import/onboard new repo (i.e. download all info about the repo)
 
 2. Database to store user preferences (queries settings, etc.):
+    * For now, lets call DbUserPreferences
     * _Optional:_ If you change your query or add a new one, you should get the option to generate its notifications for a time period.
 
 3. Database exposes generalised notifications (e.g REST API) - push notifications.
+    * For now, lets call DbNotifications
     * _Optional/Future_: Expose the notifications as a service for existing solutions like https://octobox.io (similar to GitHub APIs)
+
+## Microservices / API's
+
+**NB:** Names of APIs are up for discussion.
+
+1.    _PullFromGithub_: Octokit.Net Implementation that pulls down new Issues into DbIssues.
+
+1.    _PullToOurDb_: Issues from DbIssues pushed into DbNotifications, filtered (if any) by queries stored in DbUserPreferences.
+
+1.    _PushToOurDb_: API that handles updating DbNotifcations (i.e. marking as READ). 
 
 ## Front end
 
