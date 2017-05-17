@@ -46,5 +46,11 @@ Architecture for new tooling with web UI - see issue [#9](https://github.com/kar
             * Notification for milestone change for any issue in the query
             * Notification for label change for any issue in the query
         *Per-notification choice to be via email or only in web UI (or both) -- ideally should be configurable per query & notification kind combo
-TODO: Provide mockup
+
+## Architecture Diagrams
+
+1. _Work in Progress_: Overall Architecture Diagram (as from 17.5.2017):
+
+![Alt text](https://cdn.rawgit.com/garfbradaz/GitHubIssues/036aa3d5/docs/Overall%20Architecture.svg)
+
 
