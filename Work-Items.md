@@ -14,7 +14,7 @@ Here's list of potential work items based on [Architecture](https://github.com/k
 6. *[P2]* Design API for DbUserPreferences (read and write)
 7. *[P2]* Implement DbUserPreferences API in files
 8. *[P3]* Design API for DbNotifications (population)
-    * Incorporate scenario: I remove one of my alerts and I (may) choose in UI to remove all its notifications right now (e.g. I added it yesterday and I didn't realize it is super-noisy)
+    * Incorporate scenario: I remove one of my alerts and I (may) choose in UI to remove all its notifications right now (e.g. I added it yesterday and I didn't realize it is high-volume alert)
     * Be aware that some issues might be flagged by multiple "alerts"
     * We have to keep track of all sources of each notification 
     * If I add new alert, I should have the option to populate it for certain time period backward
