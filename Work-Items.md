@@ -1,0 +1,18 @@
+Here's list of potential work items based on [Architecture](https://github.com/karelz/GitHubIssues/wiki/Architecture#architecture-diagrams)
+
+1. Design API (abstraction) for DbIssues (into the app) - special library
+    * Data model can reuse/copy of existing DataModel in current tool
+2. Implement DbIssues API via files (for testing)
+3. Design API (abstraction) for populating DbIssues
+3. Implement PullFromGitHub to grab data from GitHub
+    1. "WebHook" to get notifications from GitHub, send info into DbIssuesPopulation interface
+    2. "Give me delta" for last x minutes - to compensate for missing notifications from "WebHook"
+    3. Identify which delta is missing from DbIssues - note: we might have missed not the last notification, but the one before? Can we somehow easily detect that?
+    4. Pull timeline for issues which need it, send into into DbIssuesPopulation interface
+4. Design API for DbUserPreferences (read and write)
+5. Implement DbUserPreferences API in files
+6. Design API for DbNotifications (population)
+    * Incorporate scenario: I remove one of my alerts and I (may) choose in UI to remove all its notifications right now (e.g. I added it yesterday and I didn't realize it is super-noisy)
+    * Be aware that some issues might be flagged by multiple "alerts"
+    * We have to keep track of all sources of each notification 
+    * If I add new alert, I should have the option to populate it for certain time period backward
