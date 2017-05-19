@@ -20,7 +20,7 @@ Here's list of potential work items based on [Architecture](https://github.com/k
     * If I add new alert, I should have the option to populate it for certain time period retroactively
 9. [TODO] **Implement PullFromNotfications**
     * Sends emails if desired
-    * Unclear if it does anything for web UI
+    * Unclear if it does anything for web UI beside a thin layer/interface (REST?), so that UI doesn't have to go directly into DB schema (which could change eventually)
 10. [TODO] **Implement notifications web UI** (like email)
 11. [TODO] **Implement UserPreferences web UI** (to set which notifications to deliver and how)
     * Advanced: Enable repo-wide queries/notifications for users who have write-permissions to the repo
