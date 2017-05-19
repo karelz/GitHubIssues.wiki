@@ -18,3 +18,9 @@ Here's list of potential work items based on [Architecture](https://github.com/k
     * Incorporate scenario: I remove one of my alerts and I (may) choose in UI to remove all its notifications right now (e.g. I added it yesterday and I didn't realize it is high-volume alert)
     * Be aware that some issues might be flagged by multiple "alerts", therefore we have to keep track of all alert-sources for each notification 
     * If I add new alert, I should have the option to populate it for certain time period retroactively
+9. [TODO] **Implement PullFromNotfications**
+    * Sends emails if desired
+    * Unclear if it does anything for web UI
+10. [TODO] **Implement notifications web UI** (like email)
+11. [TODO] **Implement UserPreferences web UI** (to set which notifications to deliver and how)
+    * Advanced: Enable repo-wide queries/notifications for users who have write-permissions to the repo
