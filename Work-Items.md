@@ -1,6 +1,7 @@
 Here's list of potential work items based on [Architecture](https://github.com/karelz/GitHubIssues/wiki/Architecture#architecture-diagrams)
 
 1. *[P1]* **Design DbIssues API** (abstraction) (app pulling info) - special library
+    * We should define list of scenarios with the API design
     * Data model can reuse/copy of existing DataModel in current tool
     * Long-term (*[P3]*) we will want also ability to do general queries on the DbIssues - e.g. EVER, ASOF [date], etc.
 2. *[P1]* **Mock DbIssues API** via files (for testing)
