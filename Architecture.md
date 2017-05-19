@@ -49,7 +49,7 @@ Architecture for new tooling with web UI - see issue [#9](https://github.com/kar
 
 ## Architecture Diagrams
 
-1. _Work in Progress_: Overall Architecture Diagram (as from 17.5.2017):
+1. _Work in Progress_: Overall Architecture Diagram (as from 19.5.2017):
 
 ![Alt text](https://cdn.rawgit.com/garfbradaz/GitHubIssues/028c4abe/docs/Overall%20Architecture.svg)
 
