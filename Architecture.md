@@ -53,5 +53,5 @@ Architecture for new tooling with web UI - see issue [#9](https://github.com/kar
 
 ![Alt text](https://cdn.rawgit.com/garfbradaz/GitHubIssues/028c4abe/docs/Overall%20Architecture.svg)
 
-
+![Alt text](https://i.imgur.com/JcZWapp.png)
 
