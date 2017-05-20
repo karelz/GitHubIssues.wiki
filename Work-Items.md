@@ -1,12 +1,7 @@
 Here's list of potential work items based on [Architecture](https://github.com/karelz/GitHubIssues/wiki/Architecture#architecture-diagrams)
 
-1. *[P1]* **Design DbIssues API** (abstraction) (app pulling info) - special library 
-[#147](https://github.com/karelz/GitHubIssues/issues/147)    
-    * We should define list of scenarios with the API design
-    * Data model can reuse/copy of existing DataModel in current tool
-    * Long-term (*[P3]*) we will want also ability to do general queries on the DbIssues - e.g. EVER, ASOF [date], etc. 
- [#148](https://github.com/karelz/GitHubIssues/issues/148)
-2. *[P1]* **Mock DbIssues API** via files (for testing)
+1. *[P1]* [Design DbIssues API](https://github.com/karelz/GitHubIssues/issues/147)
+2. *[P1]* [Mock DbIssues API](https://github.com/karelz/GitHubIssues/issues/149)
 3. *[P3]* **Explore DbIssues implementation** options - which database is best? CosmosDB, Azure Tables?
 4. *[P1]* **Design DbIssuesPopulation API** (abstraction)
 5. **Implement PullFromGitHub** to grab data from GitHub
