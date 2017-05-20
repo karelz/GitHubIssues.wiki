@@ -2,8 +2,11 @@ Here's list of potential work items based on [Architecture](https://github.com/k
 
 1. *[P1]* [Design DbIssues API](https://github.com/karelz/GitHubIssues/issues/147)
 2. *[P1]* [Mock DbIssues API](https://github.com/karelz/GitHubIssues/issues/149)
-3. *[P3]* **Explore DbIssues implementation** options - which database is best? CosmosDB, Azure Tables?
-4. *[P1]* **Design DbIssuesPopulation API** (abstraction)
+3. *[P3]* [Explore DbIssues Implementation](https://github.com/karelz/GitHubIssues/issues/151)
+4. *[P1]* [Design DbIssuesPopulation API](https://github.com/karelz/GitHubIssues/issues/152)
+
+
+
 5. **Implement PullFromGitHub** to grab data from GitHub
     1. *[P1]* "**WebHook**" to get notifications from GitHub, send info into DbIssuesPopulation interface
     2. *[P1]* "**Give me delta**" for last x minutes - to compensate for missing notifications from "WebHook"
