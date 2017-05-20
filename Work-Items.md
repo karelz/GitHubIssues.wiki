@@ -4,7 +4,7 @@ Here's list of potential work items based on [Architecture](https://github.com/k
 2. *[P1]* [Mock DbIssues API](https://github.com/karelz/GitHubIssues/issues/149)
 3. *[P3]* [Explore DbIssues Implementation](https://github.com/karelz/GitHubIssues/issues/151)
 4. *[P1]* [Design DbIssuesPopulation API](https://github.com/karelz/GitHubIssues/issues/152)
-5. *[P1]* **Implement PullFromGitHub**(https://github.com/karelz/GitHubIssues/issues/165)
+5. *[P1]* [Implement PullFromGitHub](https://github.com/karelz/GitHubIssues/issues/165)
 6. *[P2]* [Design DbUserPreferences API](https://github.com/karelz/GitHubIssues/issues/160)
 7. *[P2]* [Mock DbUserPreferences API](https://github.com/karelz/GitHubIssues/issues/159)
 8. *[P3]* [Design PullFromOurDb](https://github.com/karelz/GitHubIssues/issues/158)
