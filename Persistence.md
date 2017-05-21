@@ -16,6 +16,5 @@ This page organizes our thoughts around requirements for data stores as well as 
 
 ## Reading
 
-- [http://www.azureinformer.com/azure-documentdb-vs-azure-table-storage/](Azure DocumentDB vs Azure Table Storage)
-
+- [Azure DocumentDB vs Azure Table Storage](http://www.azureinformer.com/azure-documentdb-vs-azure-table-storage/)
 
