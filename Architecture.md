@@ -55,5 +55,5 @@ Architecture for new tooling with web UI - see issue [#9](https://github.com/kar
 
 ----- -----
 
-![Alt text](https://i.imgur.com/i0vye8h.png)
+![Alt text](https://i.imgur.com/gjiVp5w.png)
 
